@@ -84,7 +84,7 @@ How a model that isn't the Quaternius base becomes a fighter:
 
 1. `tools/build_aelia.gd -- --dump-rest <file>` writes the game skeleton's rest joints.
 2. `tools/aelia_blender.py` (Blender 5, scripts in the .blend disabled), run on the original
-   file kept in `tools/aelia/aelia_source.blend` (LFS; `.gdignore` so Godot never imports
+   file kept in `tools/aelia/aelia_source.blend` (`.gdignore` so Godot never imports
    it), clears her rig's
    constraints and turns her arms, legs and fingers from her A-pose into the game's
    T-pose (each segment aimed at the game bone's direction, the palms twisted to match);
